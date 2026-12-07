@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T03:19:25.957Z",
+  "generatedAt": "2026-12-07T05:33:52.180Z",
   "source": {
     "provider": "Yahoo Finance chart endpoint",
     "type": "exchange-delayed quote feed (fallback)",
@@ -204,7 +204,7 @@
       "symbol": "KINV-B.ST",
       "price": 73.26,
       "changePercent": 1.243781094527371,
-      "strength": 63,
+      "strength": 64,
       "event": "Lugnt handelslage i senaste uppdateringen.",
       "reportDate": "2026-04-24",
       "marketState": "UNKNOWN",
