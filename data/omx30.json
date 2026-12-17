@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T08:55:52.690Z",
+  "generatedAt": "2026-12-17T15:33:33.462Z",
   "source": {
     "provider": "Yahoo Finance chart endpoint",
     "type": "exchange-delayed quote feed (fallback)",
@@ -10,181 +10,181 @@
       "ticker": "ABB",
       "name": "ABB",
       "symbol": "ABB.ST",
-      "price": 833.4,
-      "changePercent": 2.5596849618508433,
-      "strength": 52,
+      "price": 836.6,
+      "changePercent": 2.9534826482894414,
+      "strength": 54,
       "event": "Stark handelsdag i senaste uppdateringen.",
       "reportDate": "2026-04-17",
       "marketState": "UNKNOWN",
-      "marketTime": "2026-12-17T08:55:48.000Z"
+      "marketTime": "2026-12-17T15:33:29.000Z"
     },
     {
       "ticker": "ALFA",
       "name": "Alfa Laval",
       "symbol": "ALFA.ST",
-      "price": 527.8,
-      "changePercent": 1.5781370284834357,
-      "strength": 57,
+      "price": 530.4,
+      "changePercent": 2.0785219399538017,
+      "strength": 60,
       "event": "Stark handelsdag i senaste uppdateringen.",
       "reportDate": "2026-04-22",
       "marketState": "UNKNOWN",
-      "marketTime": "2026-12-17T08:54:25.000Z"
+      "marketTime": "2026-12-17T15:32:46.000Z"
     },
     {
       "ticker": "ASSA B",
       "name": "Assa Abloy",
       "symbol": "ASSA-B.ST",
-      "price": 385.8,
-      "changePercent": 0.36420395421436896,
-      "strength": 65,
+      "price": 386.2,
+      "changePercent": 0.46826222684703733,
+      "strength": 66,
       "event": "Lugnt handelslage i senaste uppdateringen.",
       "reportDate": "2026-04-24",
       "marketState": "UNKNOWN",
-      "marketTime": "2026-12-17T08:54:08.000Z"
+      "marketTime": "2026-12-17T15:32:35.000Z"
     },
     {
       "ticker": "AZN",
       "name": "AstraZeneca",
       "symbol": "AZN.ST",
-      "price": 1832,
-      "changePercent": -1.266504985179197,
-      "strength": 60,
+      "price": 1838,
+      "changePercent": -0.9431420102398275,
+      "strength": 62,
       "event": "Lugnt handelslage i senaste uppdateringen.",
       "reportDate": "2026-04-30",
       "marketState": "UNKNOWN",
-      "marketTime": "2026-12-17T08:55:42.000Z"
+      "marketTime": "2026-12-17T15:33:23.000Z"
     },
     {
       "ticker": "ATCO A",
       "name": "Atlas Copco A",
       "symbol": "ATCO-A.ST",
-      "price": 188.15,
-      "changePercent": 2.5620059961842556,
-      "strength": 62,
+      "price": 189.1,
+      "changePercent": 3.079858272008725,
+      "strength": 64,
       "event": "Stark handelsdag i senaste uppdateringen.",
       "reportDate": "2026-04-29",
       "marketState": "UNKNOWN",
-      "marketTime": "2026-12-17T08:55:34.000Z"
+      "marketTime": "2026-12-17T15:33:25.000Z"
     },
     {
       "ticker": "ATCO B",
       "name": "Atlas Copco B",
       "symbol": "ATCO-B.ST",
-      "price": 165.9,
-      "changePercent": 2.3442319555829805,
-      "strength": 63,
+      "price": 166.6,
+      "changePercent": 2.776064157927206,
+      "strength": 65,
       "event": "Stark handelsdag i senaste uppdateringen.",
       "reportDate": "2026-04-29",
       "marketState": "UNKNOWN",
-      "marketTime": "2026-12-17T08:55:34.000Z"
+      "marketTime": "2026-12-17T15:33:27.000Z"
     },
     {
       "ticker": "BOL",
       "name": "Boliden",
       "symbol": "BOL.ST",
-      "price": 439.1,
-      "changePercent": 2.5694931090866615,
-      "strength": 26,
+      "price": 439,
+      "changePercent": 2.5461340808222324,
+      "strength": 28,
       "event": "Stark handelsdag i senaste uppdateringen.",
       "reportDate": "2026-04-23",
       "marketState": "UNKNOWN",
-      "marketTime": "2026-12-17T08:55:40.000Z"
+      "marketTime": "2026-12-17T15:33:13.000Z"
     },
     {
       "ticker": "ELUX B",
       "name": "Electrolux B",
       "symbol": "ELUX-B.ST",
-      "price": 27.22,
-      "changePercent": 0.14716703458424998,
-      "strength": 23,
+      "price": 27.55,
+      "changePercent": 1.3612950699043451,
+      "strength": 27,
       "event": "Lugnt handelslage i senaste uppdateringen.",
       "reportDate": "2026-04-25",
       "marketState": "UNKNOWN",
-      "marketTime": "2026-12-17T08:53:52.000Z"
+      "marketTime": "2026-12-17T15:33:02.000Z"
     },
     {
       "ticker": "ERIC B",
       "name": "Ericsson B",
       "symbol": "ERIC-B.ST",
-      "price": 105.5,
-      "changePercent": 0.7640878701050594,
+      "price": 105.6,
+      "changePercent": 0.8595988538681867,
       "strength": 51,
       "event": "Lugnt handelslage i senaste uppdateringen.",
       "reportDate": "2026-04-18",
       "marketState": "UNKNOWN",
-      "marketTime": "2026-12-17T08:55:46.000Z"
+      "marketTime": "2026-12-17T15:32:57.000Z"
     },
     {
       "ticker": "ESSITY B",
       "name": "Essity B",
       "symbol": "ESSITY-B.ST",
-      "price": 292.3,
-      "changePercent": -0.3069577080491055,
-      "strength": 76,
+      "price": 291.1,
+      "changePercent": -0.7162346521145859,
+      "strength": 73,
       "event": "Lugnt handelslage i senaste uppdateringen.",
       "reportDate": "2026-04-24",
       "marketState": "UNKNOWN",
-      "marketTime": "2026-12-17T08:55:33.000Z"
+      "marketTime": "2026-12-17T15:33:26.000Z"
     },
     {
       "ticker": "EVO",
       "name": "Evolution",
       "symbol": "EVO.ST",
-      "price": 892.2,
-      "changePercent": 0.13468013468013978,
-      "strength": 80,
+      "price": 897.6,
+      "changePercent": 0.7407407407407433,
+      "strength": 82,
       "event": "Lugnt handelslage i senaste uppdateringen.",
       "reportDate": "2026-04-30",
       "marketState": "UNKNOWN",
-      "marketTime": "2026-12-17T08:55:18.000Z"
+      "marketTime": "2026-12-17T15:33:32.000Z"
     },
     {
       "ticker": "GETI B",
       "name": "Getinge B",
       "symbol": "GETI-B.ST",
-      "price": 287.2,
-      "changePercent": 0.2093510118632121,
-      "strength": 81,
+      "price": 289.5,
+      "changePercent": 1.0118632240055747,
+      "strength": 84,
       "event": "Lugnt handelslage i senaste uppdateringen.",
       "reportDate": "2026-04-23",
       "marketState": "UNKNOWN",
-      "marketTime": "2026-12-17T08:54:28.000Z"
+      "marketTime": "2026-12-17T15:33:04.000Z"
     },
     {
       "ticker": "HM B",
       "name": "H&M B",
       "symbol": "HM-B.ST",
-      "price": 168.2,
-      "changePercent": -0.4439183190292986,
-      "strength": 37,
+      "price": 168.9,
+      "changePercent": -0.029594554601943147,
+      "strength": 39,
       "event": "Lugnt handelslage i senaste uppdateringen.",
       "reportDate": "2026-03-27",
       "marketState": "UNKNOWN",
-      "marketTime": "2026-12-17T08:55:47.000Z"
+      "marketTime": "2026-12-17T15:32:25.000Z"
     },
     {
       "ticker": "HEXA B",
       "name": "Hexagon B",
       "symbol": "HEXA-B.ST",
-      "price": 107.15,
-      "changePercent": 0.5159474671669901,
-      "strength": 76,
+      "price": 106.75,
+      "changePercent": 0.1407129455909997,
+      "strength": 75,
       "event": "Lugnt handelslage i senaste uppdateringen.",
       "reportDate": "2026-04-26",
       "marketState": "UNKNOWN",
-      "marketTime": "2026-12-17T08:55:50.000Z"
+      "marketTime": "2026-12-17T15:32:39.000Z"
     },
     {
       "ticker": "INVE B",
       "name": "Investor B",
       "symbol": "INVE-B.ST",
-      "price": 409.1,
-      "changePercent": 0.9002343075595103,
-      "strength": 69,
+      "price": 411.25,
+      "changePercent": 1.4305093106424989,
+      "strength": 71,
       "event": "Lugnt handelslage i senaste uppdateringen.",
       "reportDate": "2026-04-23",
       "marketState": "UNKNOWN",
-      "marketTime": "2026-12-17T08:55:46.000Z"
+      "marketTime": "2026-12-17T15:33:28.000Z"
     },
     {
       "ticker": "INDU C",
@@ -196,175 +196,175 @@
       "event": "Lugnt handelslage i senaste uppdateringen.",
       "reportDate": "2026-04-25",
       "marketState": "UNKNOWN",
-      "marketTime": "2026-12-17T08:55:08.000Z"
+      "marketTime": "2026-12-17T15:30:58.000Z"
     },
     {
       "ticker": "KINV B",
       "name": "Kinnevik B",
       "symbol": "KINV-B.ST",
-      "price": 73.52,
-      "changePercent": 1.7437032936617642,
-      "strength": 69,
+      "price": 74.28,
+      "changePercent": 2.795460835870462,
+      "strength": 73,
       "event": "Stark handelsdag i senaste uppdateringen.",
       "reportDate": "2026-04-24",
       "marketState": "UNKNOWN",
-      "marketTime": "2026-12-17T08:55:24.000Z"
+      "marketTime": "2026-12-17T15:32:00.000Z"
     },
     {
       "ticker": "NIBE B",
       "name": "NIBE-B",
       "symbol": "NIBE-B.ST",
-      "price": 42.19,
-      "changePercent": 0.572109654350405,
-      "strength": 63,
+      "price": 41.91,
+      "changePercent": -0.09535160905841776,
+      "strength": 60,
       "event": "Lugnt handelslage i senaste uppdateringen.",
       "reportDate": "2026-05-14",
       "marketState": "UNKNOWN",
-      "marketTime": "2026-12-17T08:55:35.000Z"
+      "marketTime": "2026-12-17T15:33:23.000Z"
     },
     {
       "ticker": "NDA SE",
       "name": "Nordea",
       "symbol": "NDA-SE.ST",
-      "price": 174.95,
-      "changePercent": 1.0103926096997693,
-      "strength": 47,
+      "price": 174.5,
+      "changePercent": 0.7505773672055494,
+      "strength": 46,
       "event": "Lugnt handelslage i senaste uppdateringen.",
       "reportDate": "2026-04-16",
       "marketState": "UNKNOWN",
-      "marketTime": "2026-12-17T08:55:38.000Z"
+      "marketTime": "2026-12-17T15:33:16.000Z"
     },
     {
       "ticker": "SAND",
       "name": "Sandvik",
       "symbol": "SAND.ST",
-      "price": 341.2,
-      "changePercent": 3.1750831569398246,
-      "strength": 55,
+      "price": 340.8,
+      "changePercent": 3.0541276081040287,
+      "strength": 54,
       "event": "Stark handelsdag i senaste uppdateringen.",
       "reportDate": "2026-04-24",
       "marketState": "UNKNOWN",
-      "marketTime": "2026-12-17T08:55:35.000Z"
+      "marketTime": "2026-12-17T15:33:11.000Z"
     },
     {
       "ticker": "SCA B",
       "name": "SCA B",
       "symbol": "SCA-B.ST",
-      "price": 104.55,
-      "changePercent": -0.7122507122507122,
+      "price": 104.4,
+      "changePercent": -0.8547008547008467,
       "strength": 33,
       "event": "Lugnt handelslage i senaste uppdateringen.",
       "reportDate": "2026-04-28",
       "marketState": "UNKNOWN",
-      "marketTime": "2026-12-17T08:55:10.000Z"
+      "marketTime": "2026-12-17T15:30:30.000Z"
     },
     {
       "ticker": "SEB A",
       "name": "SEB A",
       "symbol": "SEB-A.ST",
-      "price": 199.4,
-      "changePercent": 1.3726487036095665,
-      "strength": 50,
+      "price": 198.2,
+      "changePercent": 0.7625826131164211,
+      "strength": 47,
       "event": "Lugnt handelslage i senaste uppdateringen.",
       "reportDate": "2026-04-23",
       "marketState": "UNKNOWN",
-      "marketTime": "2026-12-17T08:55:46.000Z"
+      "marketTime": "2026-12-17T15:33:16.000Z"
     },
     {
       "ticker": "SHB A",
       "name": "Handelsbanken A",
       "symbol": "SHB-A.ST",
-      "price": 153.25,
-      "changePercent": 1.2219286657859936,
-      "strength": 70,
+      "price": 151.6,
+      "changePercent": 0.13210039630118137,
+      "strength": 65,
       "event": "Lugnt handelslage i senaste uppdateringen.",
       "reportDate": "2026-04-24",
       "marketState": "UNKNOWN",
-      "marketTime": "2026-12-17T08:55:37.000Z"
+      "marketTime": "2026-12-17T15:33:16.000Z"
     },
     {
       "ticker": "SKF B",
       "name": "SKF B",
       "symbol": "SKF-B.ST",
-      "price": 260.6,
-      "changePercent": 1.4007782101167403,
-      "strength": 67,
-      "event": "Lugnt handelslage i senaste uppdateringen.",
+      "price": 262.7,
+      "changePercent": 2.2178988326848206,
+      "strength": 71,
+      "event": "Stark handelsdag i senaste uppdateringen.",
       "reportDate": "2026-04-23",
       "marketState": "UNKNOWN",
-      "marketTime": "2026-12-17T08:55:31.000Z"
+      "marketTime": "2026-12-17T15:33:25.000Z"
     },
     {
       "ticker": "SWED A",
       "name": "Swedbank A",
       "symbol": "SWED-A.ST",
-      "price": 386,
-      "changePercent": 1.445466491458607,
-      "strength": 66,
+      "price": 379.5,
+      "changePercent": -0.2628120893561104,
+      "strength": 58,
       "event": "Lugnt handelslage i senaste uppdateringen.",
       "reportDate": "2026-04-23",
       "marketState": "UNKNOWN",
-      "marketTime": "2026-12-17T08:55:46.000Z"
+      "marketTime": "2026-12-17T15:33:16.000Z"
     },
     {
       "ticker": "TEL2 B",
       "name": "Tele2 B",
       "symbol": "TEL2-B.ST",
-      "price": 164.4,
-      "changePercent": -0.09115770282589224,
-      "strength": 37,
+      "price": 165.4,
+      "changePercent": 0.5165603160133663,
+      "strength": 40,
       "event": "Lugnt handelslage i senaste uppdateringen.",
       "reportDate": "2026-04-23",
       "marketState": "UNKNOWN",
-      "marketTime": "2026-12-17T08:53:09.000Z"
+      "marketTime": "2026-12-17T15:32:53.000Z"
     },
     {
       "ticker": "TELIA",
       "name": "Telia Company",
       "symbol": "TELIA.ST",
-      "price": 51.26,
-      "changePercent": 0.11718749999999056,
+      "price": 51.3,
+      "changePercent": 0.1953124999999889,
       "strength": 79,
       "event": "Lugnt handelslage i senaste uppdateringen.",
       "reportDate": "2026-04-24",
       "marketState": "UNKNOWN",
-      "marketTime": "2026-12-17T08:55:35.000Z"
+      "marketTime": "2026-12-17T15:33:14.000Z"
     },
     {
       "ticker": "VOLV B",
       "name": "Volvo B",
       "symbol": "VOLV-B.ST",
-      "price": 330.9,
-      "changePercent": -0.06040471156751599,
-      "strength": 53,
+      "price": 329.3,
+      "changePercent": -0.5436424041075237,
+      "strength": 51,
       "event": "Lugnt handelslage i senaste uppdateringen.",
       "reportDate": "2026-04-24",
       "marketState": "UNKNOWN",
-      "marketTime": "2026-12-17T08:55:27.000Z"
+      "marketTime": "2026-12-17T15:33:25.000Z"
     },
     {
       "ticker": "SAAB B",
       "name": "Saab B",
       "symbol": "SAAB-B.ST",
-      "price": 707.6,
-      "changePercent": -0.05649717514123973,
-      "strength": 73,
+      "price": 703.5,
+      "changePercent": -0.6355932203389831,
+      "strength": 70,
       "event": "Lugnt handelslage i senaste uppdateringen.",
       "reportDate": "2026-04-26",
       "marketState": "UNKNOWN",
-      "marketTime": "2026-12-17T08:55:35.000Z"
+      "marketTime": "2026-12-17T15:33:24.000Z"
     },
     {
       "ticker": "SINCH",
       "name": "Sinch",
       "symbol": "SINCH.ST",
-      "price": 43.15,
-      "changePercent": 1.8890200708382459,
-      "strength": 71,
-      "event": "Stark handelsdag i senaste uppdateringen.",
+      "price": 42.36,
+      "changePercent": 0.02361275088547346,
+      "strength": 64,
+      "event": "Lugnt handelslage i senaste uppdateringen.",
       "reportDate": "2026-04-25",
       "marketState": "UNKNOWN",
-      "marketTime": "2026-12-17T08:54:07.000Z"
+      "marketTime": "2026-12-17T15:32:51.000Z"
     }
   ]
 }
