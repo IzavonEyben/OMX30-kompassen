@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T14:28:04.877Z",
+  "generatedAt": "2026-12-24T20:08:10.566Z",
   "source": {
     "provider": "Yahoo Finance chart endpoint",
     "type": "exchange-delayed quote feed (fallback)",
